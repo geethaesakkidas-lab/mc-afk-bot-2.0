@@ -1,7 +1,7 @@
 {
   "server": {
-    "host": "4friendSMP.aternos.me", 
-    "port": 46993,
+    "host": "gamerstrom.falixsrv.me", 
+    "port": 20125,
     "version": "1.21.4"
   },
   "bot": {
